@@ -11,9 +11,6 @@ Computer Engineer focused on **full-stack web**, **mobile development**, and **s
 
 ![Tech Stack](https://skillicons.dev/icons?i=ts,js,py,c,cpp,react,fastapi,postgres,docker,linux,git,raspberrypi)
 
-### GitHub Stats
-
-![GitHub Streak](https://streak-stats.demolab.com?user=RecepSamiOzdemir&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e)
 
 ### Connect
 
