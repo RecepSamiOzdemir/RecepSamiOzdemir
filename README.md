@@ -13,10 +13,10 @@ Computer Engineer focused on **full-stack web**, **mobile development**, and **s
 
 ### GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RecepSamiOzdemir&show_icons=true&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff)
+![GitHub Streak](https://streak-stats.demolab.com?user=RecepSamiOzdemir&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e)
 
 ### Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-181717?style=flat-square)](https://linkedin.com/in/KULLANICI-ADIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-181717?style=flat-square)](https://www.linkedin.com/in/recep-sami-%C3%B6zdemir/)
 [![Email](https://img.shields.io/badge/Email-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:recepsamiozdemir@gmail.com)
 [![Localhost Uşak](https://img.shields.io/badge/Localhost_Uşak-181717?style=flat-square&logo=safari&logoColor=white)](https://localhostusak.tech)
